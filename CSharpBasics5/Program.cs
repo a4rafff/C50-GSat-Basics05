@@ -14,14 +14,23 @@
 
             //#endregion
 
-            #region Q2
+            //#region Q2
 
-            //Add an internal int copiesInStock = 5; field to Book. Print it from Main. Does it compile? Why?
+            ////Add an internal int copiesInStock = 5; field to Book. Print it from Main. Does it compile? Why?
+
+            //Book book = new Book();
+            //Console.WriteLine(book.copiesInStock);
+
+            //// sucessfully compiles because internal access modifier allows access to the field within the same solution
+
+            //#endregion
+
+            #region Q3 
+            //Add a public string Title; field to Book. Set it and print it from Main.
 
             Book book = new Book();
-            Console.WriteLine(book.copiesInStock);
-
-            // sucessfully compiles because internal access modifier allows access to the field within the same solution
+            book.Title = "Mohamed ashraf";  
+            Console.WriteLine(book.Title);
 
             #endregion
 

@@ -1,9 +1,13 @@
-﻿namespace CSharpBasics5
+﻿using System.Reflection;
+
+namespace CSharpBasics5
 {
     public class Book
     {
         private string password = "secret";
         internal int copiesInStock = 5;
+
+        public string Title;
 
     }
 }
