@@ -47,15 +47,27 @@ namespace CSharpBasics5
             //Console.WriteLine(book.Genre);
             //#endregion
 
-            #region Q5
+            //#region Q5
 
-            // Using the Genre enum above, print the underlying int value of Genre.Fiction, Genre.NonFiction, and Genre.Science by casting each to int.
+            //// Using the Genre enum above, print the underlying int value of Genre.Fiction, Genre.NonFiction, and Genre.Science by casting each to int.
+
+            //Book book = new Book();
+
+            //Console.WriteLine((int)Genre.Fiction);
+            //Console.WriteLine((int)Genre.Science);
+            //Console.WriteLine((int)Genre.NonFiction);
+
+            //#endregion
+
+            #region Q6
+
+            // Given int genreNumber = 1;, cast it into a Genre value and print the result.
+
 
             Book book = new Book();
 
-            Console.WriteLine((int)Genre.Fiction);
-            Console.WriteLine((int)Genre.Science);
-            Console.WriteLine((int)Genre.NonFiction);
+            int genreNumber = 1;
+            Console.WriteLine((Genre)genreNumber);
 
             #endregion
 
