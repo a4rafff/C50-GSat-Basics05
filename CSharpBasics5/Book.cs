@@ -1,4 +1,4 @@
-﻿using System.Reflection;
+﻿ 
 
 namespace CSharpBasics5
 {
@@ -8,6 +8,8 @@ namespace CSharpBasics5
         internal int copiesInStock = 5;
 
         public string Title;
+
+        public Genre Genre { get; set; }
 
     }
 }

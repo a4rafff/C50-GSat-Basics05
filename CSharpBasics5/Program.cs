@@ -1,4 +1,6 @@
-﻿namespace CSharpBasics5
+﻿using System.Drawing;
+
+namespace CSharpBasics5
 {
     class Program
     {
@@ -25,13 +27,24 @@
 
             //#endregion
 
-            #region Q3 
-            //Add a public string Title; field to Book. Set it and print it from Main.
+            //#region Q3 
+            ////Add a public string Title; field to Book. Set it and print it from Main.
+
+            //Book book = new Book();
+            //book.Title = "Mohamed ashraf";  
+            //Console.WriteLine(book.Title);
+
+            //#endregion
+
+            #region Q4
+
+            // Declare an enum Genre { Fiction, NonFiction, Science }. Add a Genre property to Book,assign it Genre.Science, and print it.
+
 
             Book book = new Book();
-            book.Title = "Mohamed ashraf";  
-            Console.WriteLine(book.Title);
+            book.Genre = Genre.Science;
 
+            Console.WriteLine(book.Genre);
             #endregion
 
         }
