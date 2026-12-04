@@ -59,15 +59,28 @@ namespace CSharpBasics5
 
             //#endregion
 
-            #region Q6
+            //#region Q6
 
-            // Given int genreNumber = 1;, cast it into a Genre value and print the result.
+            //// Given int genreNumber = 1;, cast it into a Genre value and print the result.
+
+
+            //Book book = new Book();
+
+            //int genreNumber = 1;
+            //Console.WriteLine((Genre)genreNumber);
+
+            //#endregion
+
+            #region Q7
+
+            // Given Genre genre = Genre.Fiction;, convert it into a string using ToString() and print it.
+
 
 
             Book book = new Book();
 
-            int genreNumber = 1;
-            Console.WriteLine((Genre)genreNumber);
+            Genre genre = Genre.Fiction;
+            Console.WriteLine(genre.ToString());
 
             #endregion
 
