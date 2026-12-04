@@ -36,15 +36,27 @@ namespace CSharpBasics5
 
             //#endregion
 
-            #region Q4
+            //#region Q4
 
-            // Declare an enum Genre { Fiction, NonFiction, Science }. Add a Genre property to Book,assign it Genre.Science, and print it.
+            //// Declare an enum Genre { Fiction, NonFiction, Science }. Add a Genre property to Book,assign it Genre.Science, and print it.
 
+
+            //Book book = new Book();
+            //book.Genre = Genre.Science;
+
+            //Console.WriteLine(book.Genre);
+            //#endregion
+
+            #region Q5
+
+            // Using the Genre enum above, print the underlying int value of Genre.Fiction, Genre.NonFiction, and Genre.Science by casting each to int.
 
             Book book = new Book();
-            book.Genre = Genre.Science;
 
-            Console.WriteLine(book.Genre);
+            Console.WriteLine((int)Genre.Fiction);
+            Console.WriteLine((int)Genre.Science);
+            Console.WriteLine((int)Genre.NonFiction);
+
             #endregion
 
         }

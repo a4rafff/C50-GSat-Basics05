@@ -6,7 +6,7 @@ namespace CSharpBasics5
 {
     public enum Genre
     {
-        Fiction,
+        Fiction=1,
         NonFiction,
         Science,
     }
