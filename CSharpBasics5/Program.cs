@@ -71,16 +71,30 @@ namespace CSharpBasics5
 
             //#endregion
 
-            #region Q7
+            //#region Q7
 
-            // Given Genre genre = Genre.Fiction;, convert it into a string using ToString() and print it.
+            //// Given Genre genre = Genre.Fiction;, convert it into a string using ToString() and print it.
 
 
 
-            Book book = new Book();
+            //Book book = new Book();
 
-            Genre genre = Genre.Fiction;
-            Console.WriteLine(genre.ToString());
+            //Genre genre = Genre.Fiction;
+            //Console.WriteLine(genre.ToString());
+
+            //#endregion
+
+            #region Q8
+
+            //Given string genreText = "Science";, convert it into a Genre value using Enum.Parse() and print the result.
+
+
+            //Book book = new Book();
+            string genreText = "Science";
+
+            Genre genre = Enum.Parse<Genre>(genreText);
+
+            Console.WriteLine(genre);
 
             #endregion
 
